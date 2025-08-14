@@ -23,7 +23,7 @@ import dist
 
 
 class Args(Tap):
-    data_path: str = '/path/to/imagenet'
+    data_path: str = '/data/imagenet/ILSVRC2012'  # path to the ImageNet dataset
     exp_name: str = 'text'
     
     # VAE

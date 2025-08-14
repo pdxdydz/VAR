@@ -155,7 +155,7 @@ class VARTrainer(object):
                     kw[f'L_{self.resos[si]}'] = ce
                 tb_lg.update(head='AR_iter_loss', **kw, step=g_it)
                 tb_lg.update(head='AR_iter_schedule', prog_a_reso=self.resos[prog_si], prog_si=prog_si, prog_wp=prog_wp, step=g_it)
-        
+
         self.var_wo_ddp.prog_si = self.vae_local.quantize.prog_si = -1
         return grad_norm, scale_log2
     
